@@ -1,5 +1,5 @@
 # Dockerfile for custom github action
-FROM golang:1.19
+FROM golang:1.26
 
 RUN mkdir /app
 COPY . /app
